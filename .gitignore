@@ -216,3 +216,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --------------------------------------------------
+# Project-specific files
+# --------------------------------------------------
+
+# Pinecone upload state
+pinecone_upload_checkpoint.json
+pinecone_upload_progress.json
+
+# Medical datasets / PDFs
+Medical_book_omics.pdf
+*.pdf
+
+# Chroma / FAISS / Vector database (if used)
+chroma_db/
+db/
+vectorstore/
+faiss_index/
+
+# Uploaded documents
+uploads/
+
+# Generated logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
